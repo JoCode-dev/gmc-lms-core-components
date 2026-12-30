@@ -1,0 +1,13 @@
+{
+  "name": "gmc-lms-core-components",
+  "version": "1.0.0",
+  "description": "Core components of a Library Management System in JavaScript: ES modules, Factory, Strategy, Observer, and dependency injection.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  }
+}
